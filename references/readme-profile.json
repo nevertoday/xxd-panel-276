@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 276｜Spatial Archive: keeps the photo and takes apart its structure and spatial relationships into a small, unfinished deconstructivist study — overlapping plan, elevation, section, axonometric and perspective fragments in extremely fine technical-pen and engraving-like lines, with guide, projection and construction lines, slight shifts, breaks and floating pieces — in graphite grey or soft black on ivory, off-white, pale grey-green or warm grey archival paper, compressed into one area of wide empty space and labelled with short archive notes and numbers in a narrow technical typeface. Not a blueprint or CAD look. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-276 or asks for a deconstructed architectural drawing, layered spatial study or archival line montage from a photo.",
-  "short_description": "空间档案：把照片的结构拆成叠在一起的极细线平面、剖面和轴测片段",
+  "short_description": "铅灰辅助线·复合投影·档案测绘稿：把照片的结构拆成叠在一起的极细线平面、剖面和轴测片段",
   "zh-CN": {
-    "name": "空间档案",
+    "name": "铅灰辅助线·复合投影·档案测绘稿",
+    "old_name": "空间档案",
+    "open": "像建筑师翻开相册，把照片拆成测绘草稿。贝果切开标了气孔，花田地下的根也画了出来。",
+    "points": [
+      {
+        "title": "大花边上缩着整片田",
+        "text": "花田那张把大朵红罂粟画在中央，左下角切出一块立体田块。花瓣就在跟前，整片田缩成一小块。这么一比，纸上错出了贴地和高空两种距离。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "湖面空着，木纹才跳出来",
+        "text": "木栈道那张，木板的纹路排得很密，湖水只截了几块方片，别处大多空成素纸。水面不涂满，密密的木纹和那片小红叶才跳得出来。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "把多视角和剖面叠在一张纸上，用细线串起来，就是复合投影。写提示词时点名加剖面和延长线就行。画老式相机也能用：中间画机身，旁边叠镜头剖面和标尺。",
+    "trick_prompt": "米白纸底针管细线绘图，用复合投影叠放主体透视、俯视与局部剖面，穿插铅灰辅助线与标尺，周围大面积留白。",
+    "when": "有层次或内部构造的照片：桥梁、花朵、贝果，或者阶梯水景。",
     "tagline": "把照片里的结构拆开，叠成一份极细线条的未完成空间研究。",
     "look": "原照片保留；主体的空间关系被拆解重组，平面、立面、剖面、轴测和透视片段用极细的针管笔线、刻线叠在一起，再加辅助线、投影线和构造线，局部错位、断开、漂浮，像还没画完。远看安静，近看线条很密。只用石墨灰或柔和黑画在米白、象牙白、浅灰绿或暖灰的档案纸色上，图纸被压在一小块区域，四周大片留白，配几条细窄字体的档案注记和编号。",
     "traits": ["解构制图", "建筑档案", "细线叠层", "米白纸面", "极端留白"],
