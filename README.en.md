@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 276｜Spatial Archive
+# XXD Panel 276｜Lead-Grey Guide Lines · Composite Projection · Archive Drawing
 
 **Takes apart the structure in your photo and layers it into an unfinished fine-line spatial study.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It's like an architect opening a photo album and breaking a photograph down into a survey sketch. A cut-open bagel has its air pockets marked; beneath the flower field, the roots are drawn too.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="A whole field tucked beside one big bloom"><br><strong>A whole field tucked beside one big bloom</strong><br>In the poppy-field image, a large red poppy sits in the centre, and a small three-dimensional section of the field is shown at the lower left. The petals are right up close; the whole field shrinks to a little patch. That contrast sets two distances against each other on the page: ground level and high above.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="The lake stays open, so the wood grain stands out"><br><strong>The lake stays open, so the wood grain stands out</strong><br>In the boardwalk image, the grain in the planks runs in tight rows, while the lake is cropped into just a few square patches and most of the rest is left as bare paper. With the water left unfilled, the close-set wood grain and that little red leaf stand out.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Layer multiple viewpoints and a section on one sheet, then link them with fine lines: that's composite projection. In your prompt, specify a section and extension lines. It works for an old-fashioned camera too: put the body in the middle, then layer a lens section and a scale beside it.
+
+Copy this line:
+
+> On off-white paper, fine technical-pen linework; use composite projection to layer a perspective view of the subject, a top view, and a local section, interspersed with lead-grey construction lines and a scale, with generous empty space around them.
+
+**When to use it:** Photographs with depth or inner structure: bridges, flowers, bagels, or stepped water features.
+
+**Formerly:** Spatial Archive<br>**Keywords:** Deconstructed drafting · Architectural archive · Layered fine lines · Off-white paper · Extreme whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 276 prompt.
 
-- **What it looks like:** Your photo stays; the subject's spatial relationships are taken apart and reassembled, with plan, elevation, section, axonometric and perspective fragments layered in extremely fine technical-pen and engraving-like lines, plus guide, projection and construction lines that shift, break off and float as if the drawing were unfinished. From a distance it is quiet; up close the lines are dense. Only graphite grey or soft black appears, on ivory, off-white, pale grey-green or warm grey archival paper; the drawing is compressed into one area surrounded by wide empty space, with a few archive notes and numbers in a narrow technical typeface.
-- **Keywords:** Deconstructed drafting · Architectural archive · Layered fine lines · Off-white paper · Extreme whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

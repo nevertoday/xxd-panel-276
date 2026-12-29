@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 276"
   short_description: "铅灰辅助线·复合投影·档案测绘稿：把照片的结构拆成叠在一起的极细线平面、剖面和轴测片段"
-  default_prompt: "Use $xxd-panel-276 to turn my photo into Spatial Archive artwork."
+  default_prompt: "Use $xxd-panel-276 to turn my photo into Lead-Grey Guide Lines artwork."
