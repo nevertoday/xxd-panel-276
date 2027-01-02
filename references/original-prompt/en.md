@@ -1,24 +1,24 @@
-请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用3:4竖版构图，延续上下双层逻辑：上半部分为真实摄影，下半部分为基于主体结构与空间隐喻的解构式绘图。
+Please turn every photo I have uploaded into a separate, independent high-end design poster. Do not combine multiple photos into one image; output each photo separately. Use an overall 3:4 portrait composition and continue the two-layer logic from top to bottom: the upper half is real photography, and the lower half is deconstructive drawing based on the subject's structure and spatial metaphors.
 
-上半部分保留原始照片，保持主体结构、真实质感、自然光影和原有色彩氛围，仅进行轻微高级调色，使其具有艺术摄影和独立出版物质感。为适配画幅，可以自然扩展天空、地面或环境背景，但不得拉伸、扭曲或改变主体。
+Preserve the original photo in the upper half, keeping the subject's structure, realistic texture, natural light and shadows, and original colour mood. Apply only subtle, refined colour grading to give it the feel of art photography and an independent publication. To fit the frame, you may naturally extend the sky, ground, or environmental background, but do not stretch, distort, or alter the subject.
 
-下半部分提取照片中最具识别性的**主体、轮廓、结构、姿态与叙事关系**，不要复制完整场景，也不要保留所有现实信息，而是围绕原图中的空间关系、结构逻辑与视觉记忆进行解构重组。通过线性结构、几何关系、局部剖面、空间碎片和叠加投影，将主体转化为具有分析性和档案感的视觉构成。
+In the lower half, extract the most recognisable **subject, outline, structure, pose and narrative relationships** from the photo. Do not copy the entire scene or preserve all the real-world information. Instead, deconstruct and recombine around the spatial relationships, structural logic, and distinctive visual cues in the original image. Use linear structures, geometric relationships, partial sectional views, spatial fragments, and overlaid projections to transform the subject into an analytical visual composition with an archival quality.
 
-画面采用 **deconstructivist drawing、palimpsestic spatial montage、composite projection、fragmented architectural composition** 的视觉语言。将不同视角、结构关系和空间信息进行叠加，形成类似建筑档案、实验制图和概念研究图纸的视觉效果。允许平面、立面、剖面、轴测、透视片段彼此重叠，但保持整体秩序，不追求完整建筑效果，而强调空间被分析、拆解和重新理解后的状态。
+Use the visual language of **deconstructivist drawing, palimpsestic spatial montage, composite projection, fragmented architectural composition**. Overlay different viewpoints, structural relationships, and spatial information to create a visual effect resembling architectural archives, experimental drawing studies, and conceptual research drawings. Allow plans, elevations, sections, axonometric views, and perspective fragments to overlap, while keeping an overall sense of order. Do not aim for a complete architectural rendering; instead, emphasise space as it is analysed, dismantled, and reinterpreted.
 
-构图强调**极端留白与信息密度梯度**。主体无需占满画面，可以被压缩于中央或局部区域，周围保留大量空气。远看保持安静、克制、理性；近看呈现细密线条、结构关系、碎片化信息和复杂空间痕迹，形成“静默表面 × 高密度内部”的视觉张力。
+Emphasise **extreme negative space and a gradient of information density** in the composition. The subject does not need to fill the frame; it can be compressed into the centre or a local area, with plenty of open space around it. From a distance, keep it quiet, restrained, and rational; up close, show dense lines, structural relationships, fragmented information, and complex traces of space, creating visual tension between a quiet surface and a densely layered interior.
 
-线条采用 **technical pen、fine drafting lines、engraving-like linework** 的语言。保持极细、克制、低情绪化的结构线，结合辅助线、投影线、轨迹线和构造线表现空间关系。允许局部错位、断裂、漂浮和未完成感，形成一种精确与不稳定并存的状态。
+Use the language of **technical pen, fine drafting lines, and engraving-like linework** for the lines. Keep the structural lines extremely fine, restrained, and emotionally neutral, and combine them with guide lines, projection lines, trajectory lines, and construction lines to show spatial relationships. Allow local misalignment, breaks, floating elements, and a sense of incompleteness, creating a state where precision and instability coexist.
 
-配色保持极简低对比体系。背景采用米白、象牙白、浅灰绿、暖灰色等档案纸张色调，线条以石墨灰、深灰或柔和黑色呈现。避免强烈色彩和装饰性效果，让视觉重点来自结构、空间和线条关系。
+Keep the palette extremely minimal and low in contrast. Use archival paper tones such as off-white, ivory, pale grey-green, and warm grey for the background, and render the lines in lead-grey, dark grey, or soft black. Avoid strong colours and decorative effects; let the visual focus come from the relationships between structure, space, and lines.
 
-文字少量介入，不作为标题，而作为档案信息、研究注释或编辑标记存在。根据主体、空间、地点或象征意义自由生成简短文字、编号或微型注释。字体使用**细窄、克制、具有技术编辑感与档案感的现代字体**，像建筑图册、艺术档案或实验出版物中的信息标记，与线稿和留白形成关系。
+Add a small amount of text, not as a title, but as archival information, research annotations, or editorial marks. Freely generate brief text, numbers, or tiny annotations based on the subject, space, location, or symbolic meaning. Use a **narrow, restrained modern typeface with a technical, editorial, archival feel**, like the information labels in an architectural book, art archive, or experimental publication, and relate it to the line drawing and negative space.
 
-整体气质应呈现：
+The overall mood should convey:
 **archival silence × technical precision × palimpsestic layering × controlled chaos × negative space**
 
-像一份尚未完成的空间研究档案，而不是一张完成后的效果图。
+Make it feel like an unfinished spatial research archive, not a completed rendering.
 
-最终效果不是把照片画得更复杂，而是提炼其中最有价值的结构关系，通过解构、留白和分析性绘图，生成一个独立成立的视觉瞬间。
+The final result should not simply make the photo more complex as a drawing. Instead, distil its most valuable structural relationships and, through deconstruction, negative space, and analytical drawing, create an independent visual moment.
 
-避免完整写实复制、普通建筑效果图、蓝图风格、CAD制图感、赛博HUD、装饰线稿、复杂背景、粗黑轮廓、商业插画感和模板化海报。
+Avoid complete photorealistic reproduction, ordinary architectural renderings, blueprint style, a CAD drafting feel, cyber HUDs, decorative line drawings, complex backgrounds, thick black outlines, a commercial illustration feel, and template-like posters.
